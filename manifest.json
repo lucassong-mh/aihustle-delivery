@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 12:22:55",
+  "generated_at": "2026-12-23 12:23:02",
   "base": "https://lucassong-mh.github.io/aihustle-delivery",
   "channels": {
     "edu": {
@@ -59,8 +59,16 @@
     "parent": {
       "name": "科学育儿",
       "desc": "登宝爸爸 · 每日两篇手机预览",
-      "latest": null,
-      "items": []
+      "latest": {
+        "id": "2026-12-23",
+        "url": "https://lucassong-mh.github.io/aihustle-delivery/parent/2026-12-23/index.html"
+      },
+      "items": [
+        {
+          "id": "2026-12-23",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/parent/2026-12-23/index.html"
+        }
+      ]
     },
     "xhs": {
       "name": "扎克伯格",
