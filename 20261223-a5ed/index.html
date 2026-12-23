@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上海省考面试考什么？1/7出分前先看看 · 发布页</title>
+<style>
+  :root { --ink:#1c2b24; --muted:#6b7a72; --line:#dfe5e0; --bg:#f5f7f4; --accent:#1d5c42; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+        font:16px/1.65 -apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:16px 16px 48px; }
+  .bar { display:flex; justify-content:space-between; align-items:center;
+         font-size:13px; color:var(--muted); margin:4px 0 14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px;
+          padding:16px; margin-bottom:14px; }
+  .label { font-size:12px; letter-spacing:.08em; color:var(--muted); margin-bottom:8px; }
+  #title { font-size:21px; font-weight:700; line-height:1.35; word-break:break-word; }
+  #body { white-space:pre-wrap; word-break:break-word; font-size:15px; line-height:1.75; margin:0; }
+  button { appearance:none; border:0; background:var(--accent); color:#fff;
+           font-size:15px; font-weight:600; padding:11px 16px; border-radius:10px; }
+  button:active { opacity:.8; }
+  .btnrow { margin-top:12px; }
+  .meta { font-size:12px; color:var(--muted); margin-top:8px; }
+  h2 { font-size:15px; margin:22px 0 10px; }
+  .shot { display:block; margin:0 0 14px; }
+  .shot img { width:100%; display:block; border-radius:12px; border:1px solid var(--line); background:#fff; }
+  .shot .cap { font-size:12px; color:var(--muted); margin-top:6px; text-align:center; }
+  .steps { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:14px; }
+  .steps li { margin:4px 0; }
+  .ok { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"><span>指北教育 · 手机发布页</span><span>20261223-a5ed</span></div>
+
+  <div class="card">
+    <div class="label">标题</div>
+    <div id="title">上海省考面试考什么？1/7出分前先看看</div>
+    <div class="meta">宽度 17.5 格（上限 20） · 正文 359 字 · 2 张图</div>
+    <div class="btnrow"><button onclick="cp('title', this)">复制标题</button></div>
+  </div>
+
+  <div class="card">
+    <div class="label">正文 + 话题</div>
+    <pre id="body">2027 上海省考 12/6 笔试已考，1/7 出分，面试预计 2—3 月（以官方公告为准）。出分前的这段时间，可以先了解一下面试：
+
+① 常见形式：以结构化面试为主，部分岗位可能有专业能力测试；具体形式、题量和时间以官方公告和招考单位通知为准
+② 常见题型：综合分析（怎么看一个现象）、计划组织（怎么组织一次活动）、人际与应变（遇到矛盾或突发怎么处理）、岗位匹配（为什么报这个岗）
+③ 答题思路：先听清问什么，再给观点和分点理由，最后落到具体做法；别背整段模板，用报考单位职责和岗位实际去答
+④ 提前了解：报考单位的主要职责、近期公开工作重点，面试时能说得出具体内容
+
+面试形式和安排以官方公告为准，分数没出之前，可以先按自己的节奏了解，不用焦虑。
+
+#上海考公 #上海省考 #公务员面试 #省考面试 #2027省考</pre>
+    <div class="btnrow"><button onclick="cp('body', this)">复制正文</button></div>
+  </div>
+
+  <h2>图片（按 01 → 02 顺序选）</h2>
+  <a class="shot" href="01.jpg" target="_blank"><img src="01.jpg" alt="第1张"><div class="cap">01 / 02 · 点开看大图，长按保存</div></a><a class="shot" href="02.jpg" target="_blank"><img src="02.jpg" alt="第2张"><div class="cap">02 / 02 · 点开看大图，长按保存</div></a>
+
+  <div class="steps">
+    <b>手动发布</b>
+    <ol>
+      <li>先复制标题和正文，选图按 01 → 02</li>
+      <li>话题在正文末尾，发布前确认每个 # 都变蓝</li>
+      <li>原创声明打开再发</li>
+      <li>发完 30 分钟看有没有「未通过」</li>
+    </ol>
+  </div>
+</div>
+<script>
+function cp(id, btn) {
+  var txt = document.getElementById(id).innerText;
+  var done = function() { var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(done).catch(function() { fallback(txt, done); });
+  } else { fallback(txt, done); }
+}
+function fallback(txt, done) {
+  var ta = document.createElement('textarea');
+  ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); done(); } catch (e) { alert('请长按文字手动复制'); }
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027考研初试结束，复试准备从哪开始？ · 发布页</title>
+<style>
+  :root { --ink:#1c2b24; --muted:#6b7a72; --line:#dfe5e0; --bg:#f5f7f4; --accent:#1d5c42; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+        font:16px/1.65 -apple-system,"PingFang SC","Helvetica Neue",sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:16px 16px 48px; }
+  .bar { display:flex; justify-content:space-between; align-items:center;
+         font-size:13px; color:var(--muted); margin:4px 0 14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px;
+          padding:16px; margin-bottom:14px; }
+  .label { font-size:12px; letter-spacing:.08em; color:var(--muted); margin-bottom:8px; }
+  #title { font-size:21px; font-weight:700; line-height:1.35; word-break:break-word; }
+  #body { white-space:pre-wrap; word-break:break-word; font-size:15px; line-height:1.75; margin:0; }
+  button { appearance:none; border:0; background:var(--accent); color:#fff;
+           font-size:15px; font-weight:600; padding:11px 16px; border-radius:10px; }
+  button:active { opacity:.8; }
+  .btnrow { margin-top:12px; }
+  .meta { font-size:12px; color:var(--muted); margin-top:8px; }
+  h2 { font-size:15px; margin:22px 0 10px; }
+  .shot { display:block; margin:0 0 14px; }
+  .shot img { width:100%; display:block; border-radius:12px; border:1px solid var(--line); background:#fff; }
+  .shot .cap { font-size:12px; color:var(--muted); margin-top:6px; text-align:center; }
+  .steps { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:14px; }
+  .steps li { margin:4px 0; }
+  .ok { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar"><span>指北教育 · 手机发布页</span><span>20261223-63ab</span></div>
+
+  <div class="card">
+    <div class="label">标题</div>
+    <div id="title">2027考研初试结束，复试准备从哪开始？</div>
+    <div class="meta">宽度 18 格（上限 20） · 正文 342 字 · 2 张图</div>
+    <div class="btnrow"><button onclick="cp('title', this)">复制标题</button></div>
+  </div>
+
+  <div class="card">
+    <div class="label">正文 + 话题</div>
+    <pre id="body">2027 考研初试 12/19-20 已结束，成绩按官方口径 1 月底前发布，国家线和复试 3 月前后。等分这段时间，复试可以慢慢准备起来：
+
+① 专业课：先查目标院校去年的复试科目和参考书，把框架过一遍，不用等出分才翻书
+② 英语听说：准备 1 分钟和 3 分钟两个版本的自我介绍，常见问答（为什么报、本科项目、读研规划）各写几句
+③ 综合面试：梳理本科课程、论文/项目、实习和证书，每段经历想清楚「我做了什么、结果是什么」
+④ 材料清单：成绩单、学生证或毕业证、个人陈述、证书等，按报考院校复试通知逐项准备
+
+具体科目、形式和时间以报考院校研究生院官网通知为准。成绩没出之前，不用先给自己下结论，按自己的节奏准备就好。
+
+#2027考研 #考研复试 #考研 #考研初试 #考研备考</pre>
+    <div class="btnrow"><button onclick="cp('body', this)">复制正文</button></div>
+  </div>
+
+  <h2>图片（按 01 → 02 顺序选）</h2>
+  <a class="shot" href="01.jpg" target="_blank"><img src="01.jpg" alt="第1张"><div class="cap">01 / 02 · 点开看大图，长按保存</div></a><a class="shot" href="02.jpg" target="_blank"><img src="02.jpg" alt="第2张"><div class="cap">02 / 02 · 点开看大图，长按保存</div></a>
+
+  <div class="steps">
+    <b>手动发布</b>
+    <ol>
+      <li>先复制标题和正文，选图按 01 → 02</li>
+      <li>话题在正文末尾，发布前确认每个 # 都变蓝</li>
+      <li>原创声明打开再发</li>
+      <li>发完 30 分钟看有没有「未通过」</li>
+    </ol>
+  </div>
+</div>
+<script>
+function cp(id, btn) {
+  var txt = document.getElementById(id).innerText;
+  var done = function() { var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(done).catch(function() { fallback(txt, done); });
+  } else { fallback(txt, done); }
+}
+function fallback(txt, done) {
+  var ta = document.createElement('textarea');
+  ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); done(); } catch (e) { alert('请长按文字手动复制'); }
+  document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>
