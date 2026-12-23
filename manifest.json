@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-23 12:21:43",
+  "base": "https://lucassong-mh.github.io/aihustle-delivery",
+  "channels": {
+    "edu": {
+      "name": "指北教育",
+      "desc": "考公 / 考研 / 专升本 · 每日两篇手机预览",
+      "latest": {
+        "id": "20261223-a5ed",
+        "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261223-a5ed/index.html"
+      },
+      "items": [
+        {
+          "id": "20261223-a5ed",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261223-a5ed/index.html"
+        },
+        {
+          "id": "20261223-63ab",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261223-63ab/index.html"
+        },
+        {
+          "id": "20261218-d5f2",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261218-d5f2/index.html"
+        },
+        {
+          "id": "20261218-b087",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261218-b087/index.html"
+        },
+        {
+          "id": "20261217-d5f2",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261217-d5f2/index.html"
+        },
+        {
+          "id": "20261217-61f8",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261217-61f8/index.html"
+        },
+        {
+          "id": "20261217-3a30",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261217-3a30/index.html"
+        },
+        {
+          "id": "20261216-d382",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261216-d382/index.html"
+        },
+        {
+          "id": "20261216-90cb",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261216-90cb/index.html"
+        },
+        {
+          "id": "20261216-19e2",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261216-19e2/index.html"
+        },
+        {
+          "id": "pack-2027",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/pack-2027/index.html"
+        }
+      ]
+    },
+    "parent": {
+      "name": "科学育儿",
+      "desc": "登宝爸爸 · 每日两篇手机预览",
+      "latest": null,
+      "items": []
+    },
+    "xhs": {
+      "name": "扎克伯格",
+      "desc": "XHS 科技号 · 观点版待审预览",
+      "latest": {
+        "id": "2026-12-23",
+        "url": "https://lucassong-mh.github.io/aihustle-delivery/xhs/2026-12-23/index.html"
+      },
+      "items": [
+        {
+          "id": "2026-12-23",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/xhs/2026-12-23/index.html"
+        }
+      ]
+    },
+    "haomingtang": {
+      "name": "好名堂",
+      "desc": "每日一姓 · 起名（预留）",
+      "latest": null,
+      "items": []
+    },
+    "maimai": {
+      "name": "脉脉",
+      "desc": "人类接口 · 热点观察（预留）",
+      "latest": null,
+      "items": []
+    }
+  }
+}
