@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宝妈宝爸看过来，登宝爸爸想和你互关 · 手机互传</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 18px; background: #FBF9F3; color: #2B2B2B;
+         font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", sans-serif; }
+  .tag { display:inline-block; background:#A8503C; color:#FBF9F3; font-size:13px; font-weight:700;
+          padding:5px 12px; border-radius:999px; margin-bottom:10px; }
+  h1 { font-size: 22px; line-height: 1.5; margin: 4px 0 10px; }
+  .hint { font-size: 13px; color: #8A847A; line-height: 1.6; margin: 6px 0 14px; }
+  h2 { font-size: 15px; margin: 24px 0 8px; color: #A8503C; }
+  textarea { width: 100%; min-height: 220px; padding: 12px; border: 1px solid #E0D8CA;
+              border-radius: 10px; background: #fff; font-size: 15px; line-height: 1.7; color:#2B2B2B; }
+  textarea.short { min-height: 64px; }
+  .row { display: flex; gap: 8px; margin: 8px 0 4px; }
+  button { flex: 1; padding: 12px 12px; border: 0; border-radius: 10px;
+            background: #A8503C; color: #fff; font-size: 15px; font-weight: 600; }
+  button.alt { background: #6B7F5E; }
+  figure { margin: 14px 0 8px; background: #fff; border: 1px solid #E6E0D4; border-radius: 12px; overflow: hidden; }
+  figure img { width: 100%; display: block; }
+  figcaption { padding: 8px 12px; font-size: 13px; color: #8A847A; }
+  .foot { margin-top: 26px; font-size: 12px; color: #A39E97; line-height: 1.7; }
+</style>
+</head>
+<body>
+  <div class="tag">育儿号互关测试 · 12/24</div>
+  <h1>宝妈宝爸看过来，登宝爸爸想和你互关</h1>
+  <div class="hint">手机打开本页：长按图片保存到相册；标题/正文/置顶评论点按钮一键复制。</div>
+
+  <h2>标题</h2>
+  <textarea id="title" class="short">宝妈宝爸看过来，登宝爸爸想和你互关</textarea>
+  <div class="row"><button onclick="copyBox('title')">复制标题</button></div>
+
+  <h2>正文（含标签）</h2>
+  <textarea id="body">宝妈宝爸看过来～这是一篇登宝爸爸的互关帖，欢迎互关。
+
+我是登宝爸爸，一个 95 后理工科奶爸。第一次当爸，很多说法听起来都有道理，回头对指南才发现不少对不上，所以开始把查到的记下来。
+
+带娃这件事，我先翻书再说话：每条内容至少核对一个官方指南，文末标出处（世界卫生组织、美国儿科学会、中国营养学会这些），写清指南怎么说、今天怎么做、什么时候该问儿保。
+
+目前主要写 0-6 月龄的吃、睡、护。每天 2 条，一篇只讲一个点，看完就能用。不制造焦虑，不卖货，也不装医生。疾病、用药、筛查这些我不碰，具体问题请面诊儿科医生。
+
+关注我，你会看到：能直接照做的日常小知识，和每一条的出处。更新都在娃睡着以后，尽量写短，30 秒能看完、当天能用。
+
+更新：早上和中午各一条，中间隔 4 小时以上。
+
+想互关的欢迎关注，评论区留一句宝宝多大月龄、最近最头疼的是吃、睡还是护理，我看到会回关。同频的爸妈优先，不搞僵尸粉。不着急，一起慢慢来。
+
+#互关 #科学育儿 #新手爸妈 #新手爸爸 #育儿知识 #宝宝护理</textarea>
+  <div class="row">
+    <button onclick="copyBox('body')">复制正文</button>
+    <button class="alt" onclick="selectBox('body')">全选正文</button>
+  </div>
+
+  <h2>图片（上传这 1 张）</h2>
+  <figure><img src="01-封面.png" alt="宝妈宝爸看过来，登宝爸爸想和你互关"><figcaption>01 封面 · 长按图片保存</figcaption></figure>
+
+  <h2>置顶评论（发完自己置顶）</h2>
+  <textarea id="pin" class="short">想互关的，关注后在评论区留一句宝宝月龄 + 最近最头疼吃、睡还是护理，我逐个回关。</textarea>
+  <div class="row"><button onclick="copyBox('pin')">复制置顶评论</button></div>
+
+  <div class="foot">只给手机互传用 · 发后观察几小时，设私密前先截图数据。</div>
+<script>
+function selectBox(id) {
+  const el = document.getElementById(id);
+  el.focus(); el.select(); el.setSelectionRange(0, el.value.length);
+}
+function copyBox(id) {
+  const el = document.getElementById(id);
+  selectBox(id);
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+  if (navigator.clipboard && !ok) {
+    navigator.clipboard.writeText(el.value).then(() => alert('已复制')).catch(() => alert('请长按全选复制'));
+  } else {
+    alert(ok ? '已复制' : '请长按全选复制');
+  }
+}
+</script>
+</body>
+</html>
