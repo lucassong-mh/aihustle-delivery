@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 09:21:12",
+  "generated_at": "2026-12-29 09:21:41",
   "base": "https://lucassong-mh.github.io/aihustle-delivery",
   "channels": {
     "edu": {
@@ -13,6 +13,10 @@
         {
           "id": "20261229-ef2d",
           "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261229-ef2d/index.html"
+        },
+        {
+          "id": "20261229-4113",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261229-4113/index.html"
         },
         {
           "id": "20261229-2826",
@@ -53,10 +57,6 @@
         {
           "id": "20261224-cdb3",
           "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261224-cdb3/index.html"
-        },
-        {
-          "id": "20261223-a5ed",
-          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261223-a5ed/index.html"
         }
       ]
     },
