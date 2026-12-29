@@ -1,15 +1,19 @@
 {
-  "generated_at": "2026-12-28 10:36:24",
+  "generated_at": "2026-12-29 09:18:42",
   "base": "https://lucassong-mh.github.io/aihustle-delivery",
   "channels": {
     "edu": {
       "name": "指北教育",
       "desc": "考公 / 考研 / 专升本 · 每日两篇手机预览",
       "latest": {
-        "id": "20261228-ef2d",
-        "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261228-ef2d/index.html"
+        "id": "20261229-ef2d",
+        "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261229-ef2d/index.html"
       },
       "items": [
+        {
+          "id": "20261229-ef2d",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261229-ef2d/index.html"
+        },
         {
           "id": "20261228-ef2d",
           "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261228-ef2d/index.html"
@@ -53,10 +57,6 @@
         {
           "id": "20261223-63ab",
           "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261223-63ab/index.html"
-        },
-        {
-          "id": "20261218-d5f2",
-          "url": "https://lucassong-mh.github.io/aihustle-delivery/edu/20261218-d5f2/index.html"
         }
       ]
     },
