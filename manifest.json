@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 09:39:21",
+  "generated_at": "2027-01-01 14:25:53",
   "base": "https://lucassong-mh.github.io/aihustle-delivery",
   "channels": {
     "edu": {
@@ -82,10 +82,14 @@
       "name": "扎克伯格",
       "desc": "XHS 科技号 · 观点版待审预览",
       "latest": {
-        "id": "2026-12-30",
-        "url": "https://lucassong-mh.github.io/aihustle-delivery/xhs/2026-12-30/index.html"
+        "id": "2027-01-01",
+        "url": "https://lucassong-mh.github.io/aihustle-delivery/xhs/2027-01-01/index.html"
       },
       "items": [
+        {
+          "id": "2027-01-01",
+          "url": "https://lucassong-mh.github.io/aihustle-delivery/xhs/2027-01-01/index.html"
+        },
         {
           "id": "2026-12-30",
           "url": "https://lucassong-mh.github.io/aihustle-delivery/xhs/2026-12-30/index.html"
